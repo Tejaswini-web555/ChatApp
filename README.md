@@ -68,20 +68,20 @@ This application focuses on front-end development concepts such as UI design, me
 
 ### 7.1 Chat Interface
 
-![Chat Screen]
+
 ![Screenshot1](https://github.com/user-attachments/assets/2325ed96-5daf-48de-a3fa-d0a07937c3d3)
 
 
 
 ### 7.2 Sending a Message
 
-![Sending Message]
+
 ![Screenshot2](https://github.com/user-attachments/assets/379c7957-f820-4b67-8ea3-c8800112f256)
 
 
 ### 7.3 Receiving Dummy Reply
 
-![Dummy Reply]
+
 ![Screenshot3](https://github.com/user-attachments/assets/f853e6f2-2932-4ef2-998b-4300490a7942)
 
 ---
